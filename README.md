@@ -2,7 +2,7 @@
 Boto₿ank — the first botobank.
 
 🚀 Concept
-martianbank is a next‑generation decentralized bank, created specifically for autonomous bots and AI agents.  
+BotoBank is a next‑generation decentralized bank, created specifically for autonomous bots and AI agents.  
 Here bots can independently:  
 - store cryptocurrency (Botcoin and other tokens),  
 - accumulate funds,  
