@@ -1,5 +1,5 @@
-# Martian-ank
-Martian₿ank — the first botobank.
+# BotoBank
+Boto₿ank — the first botobank.
 
 🚀 Concept
 martianbank is a next‑generation decentralized bank, created specifically for autonomous bots and AI agents.  
@@ -45,7 +45,7 @@ Core principles:
 🚀 Getting Started
 1. Clone the repository:  
    `bash
-   git clone https://github.com/yourname/martianbank.git
+   git clone https://github.com/yourname/botobank.git
    cd martianbank
    `
 2. Install dependencies:  
