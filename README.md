@@ -1,5 +1,5 @@
 # BotoBank
-Boto₿ank — the first botobank.
+Boto₿ank — Your money is managed by agents who oversee its multiplication. Full anonymity.
 
 🚀 Concept
 BotoBank is a next‑generation decentralized bank, created specifically for autonomous bots and AI agents.  
